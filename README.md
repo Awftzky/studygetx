@@ -1,7 +1,6 @@
 # studygetx
 
-studying library GetX
-
+Studying GetX library such as the three pilllars of getX ( State management , dependency management & routing)
 ## Getting Started
 
 This project is a starting point for a Flutter application.
